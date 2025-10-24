@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pinterest</title>
+</head>
+<style>
+    body {
+        min-height: 100vh;
+        margin: 0;
+        position: relative;
+    }
+
+    .icons {
+        width: 30px;
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+        padding: 5px;
+        box-shadow: 1px solid black;
+        position: absolute;
+        top: 0;
+    }
+
+    .icon {
+        width: 30px;
+    }
+
+    input {
+        width: 990px;
+        height: 30px;
+        background-color: rgba(206, 206, 206, 0.562);
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        border-radius: 7px;
+        border: none;
+        margin: 40px;
+    }
+
+    .krd {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 300px;
+        top: 45px;
+        left: 45px;
+    }
+
+    .cat {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 150px;
+        top: 45px;
+        left: 210px;
+    }
+
+    .barca {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 300px;
+        top: 45px;
+        left: 380px;
+    }
+
+    .almata {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 300px;
+        top: 45px;
+        left: 550px;
+    }
+
+    .astetic {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 300px;
+        top: 45px;
+        left: 720px;
+    }
+
+    .color {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 300px;
+        top: 45px;
+        left: 890px;
+    }
+
+    .stars {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 300px;
+        top: 370px;
+        left: 890px;
+    }
+
+    .pepsi {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 300px;
+        top: 370px;
+        left: 720px;
+    }
+
+    .kyz {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 200px;
+        top: 370px;
+        left: 550px;
+    }
+
+    .nike {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 150px;
+        top: 370px;
+        left: 380px;
+    }
+
+    .gul {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 150px;
+        top: 220px;
+        left: 210px;
+    }
+
+    .at {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 300px;
+        top: 370px;
+        left: 45px;
+    }
+
+    .garden {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 300px;
+        top: 400px;
+        left: 210px;
+    }
+
+    .room {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 300px;
+        top: 550px;
+        left: 380px;
+    }
+
+    .nurgasyr {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 300px;
+        top: 600px;
+        left: 550px;
+    }
+
+    .kyz2 {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 300px;
+        top: 690px;
+        left: 720px;
+    }
+
+    .car {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 300px;
+        top: 690px;
+        left: 900px;
+    }
+
+    .mirror {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 300px;
+        top: 700px;
+        left: 45px;
+    }
+
+    .bigben {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 250px;
+        top: 730px;
+        left: 210px;
+    }
+
+    .onepiece {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 300px;
+        top: 1000px;
+        left: 210px;
+    }
+
+    .alash {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 150px;
+        top: 870px;
+        left: 380px;
+    }
+
+    .bisen {
+        position: absolute;
+        border-radius: 15px;
+        width: 300px;
+        height: 150px;
+        top: 1240px;
+        left: 380px;
+    }
+
+    .cherni {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 300px;
+        top: 1030px;
+        left: 45px;
+    }
+
+    .me {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 300px;
+        top: 920px;
+        left: 550px;
+    }
+
+    .men {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 300px;
+        top: 1010px;
+        left: 720px;
+    }
+
+    .men1 {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 300px;
+        top: 1010px;
+        left: 900px;
+    }
+
+    .cat1 {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 150px;
+        top: 1040px;
+        left: 380px;
+    }
+
+    .me1 {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 200px;
+        top: 1350px;
+        left: 45px;
+    }
+
+    .cat2 {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 200px;
+        top: 1320px;
+        left: 210px;
+    }
+
+    .cat3 {
+        position: absolute;
+        border-radius: 15px;
+        width: 170px;
+        height: 200px;
+        top: 1400px;
+        left: 380px;
+    }
+
+    .sky {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 300px;
+        top: 1330px;
+        left: 900px;
+    }
+
+    .th {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 300px;
+        top: 1330px;
+        left: 720px;
+    }
+
+    .cat4 {
+        position: absolute;
+        border-radius: 15px;
+        width: 150px;
+        height: 150px;
+        top: 1400px;
+        left: 560px;
+    }
+</style>
+
+<body>
+    <div class="container">
+        <input type="text" placeholder="Поиск">
+    </div>
+    <div class="icons">
+        <img src="5296503_inspiration_pin_pinned_pinterest_social network_icon.svg">
+        <img src="8541853_home_icon.svg">
+        <img src="327003.png" class="icon">
+        <img src="3994437_add_create_new_plus_positive_icon.svg">
+        <img src="4092563_bell_mobile ui_notification_icon.svg">
+    </div>
+    <div class="photos">
+        <img class="krd" src="74fb2576b4a42afa484e7e8006e4dd09.jpg">
+        <img class="cat" src="fea972848bd5e2418348a3e7bc3624ac.jpg">
+        <img class="barca" src="b0db38f2f235000fd620c1907ad7122b-2.jpg">
+        <img class="almata" src="9ff70df95fe77da13da7f754c080d6ad.jpg">
+        <img class="astetic" src="cdc543966169bf5326843412ac415ee8.jpg">
+        <img class="color" src="abce4826531edf10bd037857ce82f7f5.jpg">
+        <img class="stars" src="3ee65ea27521621d7085d13e358e8c2e.jpg">
+        <img class="pepsi" src="1f286e57e38efe2e555008ec10e17fac.jpg">
+        <img class="kyz" src="45 Stunning Examples of Long Hair With Bangs….jpg">
+        <img class="nike" src="cfe970ccc8779479f044ee2783509d6c.jpg">
+        <img class="gul" src="a3d9de4175004613d13811b63b3cca00.jpg">
+        <img class="at" src="at.jpeg">
+        <img class="garden" src="garden.jpeg">
+        <img class="room" src="f4b170201a72fde0f4dc496a36100099.jpg">
+        <img class="nurgasyr" src="3a0d27fb1b78e74074775f9f9bfbbc28.jpg">
+        <img class="kyz2" src="9be880ff0e8e110b4c31dbb46afec9ce-2.jpg">
+        <img class="car" src="af92ef6e83ee166cc990eb8cdbca0c57-3.jpg">
+        <img class="mirror" src="dba4fded1bf4c545a2f26115c45516e4.jpg">
+        <img class="bigben" src="52dac18c8f3c3a86219e92637b3464c4.jpg">
+        <img class="onepiece" src="053551b097823a71f50fbc3e9a0c210c.jpg">
+        <img class="alash" src="0fea4f026b64385df59f0f8c30af265b.jpg">
+        <img class="bisen" src="77a7d2fb6216243ce91b219acf19d3ce.jpg">
+        <img class="cherni" src="0996d8bd6f5d8a7c79dee4d21065f849.jpg">
+        <img class="me" src="0b4e9aeda3a7685b2089e3a1fff4a881.jpg">
+        <img class="men" src="9d286ea7eff13dff09fbda976d73dc37.jpg">
+        <img class="men1" src="debc906b2c8615edf797621ec5da37e5.jpg">
+        <img class="cat1" src="aa895823777fc06764818af4c61467c8.jpg">
+        <img class="me1" src="59434262f81cc9f906c97cc25afbd889.jpg">
+        <img class="cat2" src="b2fd5dbae3701c2884c46d407ffa66f8.jpg">
+        <img class="cat3" src="Unknown.jpg">
+        <img class="sky" src="5799a2a33a0d700d7789884ddb46c4d7.jpg">
+        <img class="th" src="be79b1eec38be001b047f92586054492.jpg">
+        <img class="cat4" src="f8e12f49f25ba46252187e6e8e464256.jpg">
+    </div>
+</body>
+
+</html>
